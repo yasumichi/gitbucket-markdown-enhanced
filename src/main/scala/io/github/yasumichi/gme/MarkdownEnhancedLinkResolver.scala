@@ -70,7 +70,10 @@ class MarkdownEnhancedLinkResolver extends LinkResolver with WikiService {
     }
     var plusPath = "/"
     if (pathElems.length > 5) {
-      if (MarkdownEnhancedRenderer.BASENAME.get(context.getOptions()) == URLDecoder.decode(pathElems.last, StandardCharsets.UTF_8.name())) {
+      if (
+        MarkdownEnhancedRenderer.BASENAME
+          .get(context.getOptions()) == URLDecoder.decode(pathElems.last, StandardCharsets.UTF_8.name())
+      ) {
         plusPath += pathElems.slice(5, pathElems.length - 1).mkString("/") + "/"
       } else {
         plusPath += pathElems.slice(5, pathElems.length).mkString("/") + "/"
