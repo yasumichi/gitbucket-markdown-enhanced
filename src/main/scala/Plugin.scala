@@ -68,7 +68,8 @@ class Plugin extends gitbucket.core.plugin.Plugin {
     new Version("0.11.0"),
     new Version("0.11.1"),
     new Version("0.11.2"),
-    new Version("0.11.3")
+    new Version("0.11.3"),
+    new Version("0.12.0")
   )
 
   // Renderer instance
