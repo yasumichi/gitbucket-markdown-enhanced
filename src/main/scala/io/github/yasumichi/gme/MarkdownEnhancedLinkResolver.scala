@@ -7,6 +7,8 @@ import com.vladsch.flexmark.html.renderer.{LinkStatus, LinkResolverBasicContext,
 import com.vladsch.flexmark.util.ast.Node
 import java.{util => ju}
 import java.net.URI;
+import java.net.URLDecoder
+import java.nio.charset.StandardCharsets
 
 import org.slf4j.LoggerFactory
 import gitbucket.core.service.WikiService
@@ -68,7 +70,7 @@ class MarkdownEnhancedLinkResolver extends LinkResolver with WikiService {
     }
     var plusPath = "/"
     if (pathElems.length > 5) {
-      if (MarkdownEnhancedRenderer.BASENAME.get(context.getOptions()) == pathElems.last) {
+      if (MarkdownEnhancedRenderer.BASENAME.get(context.getOptions()) == URLDecoder.decode(pathElems.last, StandardCharsets.UTF_8.name())) {
         plusPath += pathElems.slice(5, pathElems.length - 1).mkString("/") + "/"
       } else {
         plusPath += pathElems.slice(5, pathElems.length).mkString("/") + "/"
