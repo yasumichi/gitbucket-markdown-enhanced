@@ -1,6 +1,6 @@
 name := "gitbucket-markdown-enhanced"
 organization := "io.github.gitbucket"
-version := "0.12.0"
+version := "0.13.0"
 scalaVersion := "2.13.16"
 gitbucketVersion := "4.48.0"
 libraryDependencies += "com.vladsch.flexmark" % "flexmark-all" % "0.64.8"
