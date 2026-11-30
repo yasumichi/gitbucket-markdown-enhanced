@@ -588,7 +588,8 @@ In the above case, the following slide will be displayed:
 | Plugin version | GitBucket minimum version |
 | -------------- | ------------------------- |
 | - 0.10.1       | 4.36.2                    |
-| 0.10.2-        | 4.40.0                    |
+| 0.10.2-0.11.3  | 4.40.0                    |
+| 0.12.0-        | 4.48.0                    |
 
 ## Build from source
 
